@@ -1,0 +1,11 @@
+{
+  "name": "mia",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "prod": "node server.js"
+  },
+  "author": "Mia",
+  "license": "MIT",
+  "description": ""
+}
